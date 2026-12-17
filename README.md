@@ -1,4 +1,4 @@
-# Todo List
+# Todo List App
 
 A clean, responsive todo list app built with HTML, CSS, and JavaScript. Tasks are saved automatically in browser local storage.
 
